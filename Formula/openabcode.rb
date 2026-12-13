@@ -2,25 +2,25 @@ class Openabcode < Formula
   desc "AI coding agent with task routing and hosted gateway"
   homepage "https://openabcode.com"
   license "AGPL-3.0"
-  version "1.6.0"
+  version "1.6.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/matrixmapai/openabcode/releases/download/v1.6.0/openabcode-darwin-arm64.tar.gz"
-      sha256 "37b00bba1304597548be5013b30cfc915573617c3bc80594a35b629037fdb7ed"
+      url "https://github.com/matrixmapai/openabcode/releases/download/v1.6.1/openabcode-darwin-arm64.tar.gz"
+      sha256 "f3ac1752feacfaa06f7aa14efe096390aca5dc82b1d8f86ec03de9781f060b4b"
     else
-      url "https://github.com/matrixmapai/openabcode/releases/download/v1.6.0/openabcode-darwin-x64.tar.gz"
-      sha256 "cb57eeff050a356cb640512828a15fc5d8ed32770c68f49f81a65b948494249c"
+      url "https://github.com/matrixmapai/openabcode/releases/download/v1.6.1/openabcode-darwin-x64.tar.gz"
+      sha256 "e212a5d0c02156fdcdfd8b33a5f93da275e4659f4a308120d7fde9d6eede19db"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/matrixmapai/openabcode/releases/download/v1.6.0/openabcode-linux-arm64.tar.gz"
-      sha256 "d4c0039c7d48d46b00ad9319d264e0bbdf5fb8f3479e3264900bcdc8cf5c120f"
+      url "https://github.com/matrixmapai/openabcode/releases/download/v1.6.1/openabcode-linux-arm64.tar.gz"
+      sha256 "5ba6685b041d24158eaf3069f76e992e336eef074726b56077ad05e42f9cf66e"
     else
-      url "https://github.com/matrixmapai/openabcode/releases/download/v1.6.0/openabcode-linux-x64.tar.gz"
-      sha256 "3a6ca85e4c3e8f92dc9a918c09f493e1836f492f45239d2a3f89399f823b38ae"
+      url "https://github.com/matrixmapai/openabcode/releases/download/v1.6.1/openabcode-linux-x64.tar.gz"
+      sha256 "d9f8a6801400b44d51343426ebe7fa0958ace04dd165e202bd536b1c32793612"
     end
   end
 
